@@ -25,6 +25,12 @@ It also works on posts and custom post types, media, menus and site settings, an
 
 [Connect Claude to your WordPress site and build a page](https://youtu.be/wEzFXRFCvco) (guide video).
 
+## What it needs
+
+- WordPress 6.9 or later, and PHP 7.4 or later.
+- The [MCP Adapter](https://wordpress.org/plugins/mcp-adapter/) plugin from WordPress.org, active. It gives the site its MCP address, and WordPress asks for it when you activate Perxel MCP for Nectar Blocks.
+- Nectar Blocks, the blocks it is built and tested for.
+
 ## How to get it
 
 Perxel MCP for Nectar Blocks comes with Perxel's Site Care AI plan: we install it, switch it on for your site and show your team how to connect Claude or ChatGPT. See [perxel.com/en/products/perxel-mcp-for-nectar-blocks](https://perxel.com/en/products/perxel-mcp-for-nectar-blocks).
